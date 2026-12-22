@@ -1,0 +1,27 @@
+MESİHCİ MASASI v1 — PORTATİV (QURAŞDIRMA TƏLƏB ETMİR)
+=====================================================
+
+1. Bu ZIP faylını istənilən qovluğa açın (məsələn, Masaüstü və ya C:\Mesihci).
+2. "Mesihci Masası v1" qovluğunu açın.
+3. "Mesihci Masası v1.exe" faylına iki dəfə klikləyin.
+
+Vacibdir:
+- "Mesihci Masası v1.exe" faylını tək kopyalamayın! "resources" qovluğu və
+  digər fayllar exe ilə eyni qovluqda qalmalıdır. Köçürmək üçün bütün
+  "Mesihci Masası v1" qovluğunu (və ya ZIP faylını) köçürün.
+- Heç bir quraşdırma, Node.js, Python və ya əlavə proqram lazım deyil.
+- Windows 10 / 11 (64-bit) lazımdır.
+- İncil tam offline işləyir. Hava durumu və yenilənmə üçün internet lazımdır.
+- İlk açılışda Windows SmartScreen xəbərdarlığı göstərə bilər:
+  "More info" → "Run anyway" seçin (proqram rəqəmsal imzalanmayıb).
+- Proqram ekranın sağ aşağı küncündə açılır və həmişə üstdə qalır.
+- Bağlamaq üçün başlıqdakı × düyməsi, minimallaşdırmaq üçün — düyməsi.
+- Yenilənmə paneli: başlığın sol tərəfindəki loqo + "Mesihci Masası" yazısına klikləyin.
+  Susmaya görə yeniləmələr GitHub deposundan yüklənir:
+  https://github.com/kamranramazanzada-pixel/Mesihci-Masasi
+
+Fayl quruluşu:
+  Mesihci Masası v1.exe      — əsas proqram
+  resources\app\             — tətbiqin bütün lazımlı faylları (toxunmayın)
+  locales\, *.dll, *.pak     — Electron/Chromium komponentləri (toxunmayın)
+  OXU_MENI.txt               — bu təlimat
